@@ -1,0 +1,23 @@
+# Credentials — never commit
+config.json
+
+# Local tooling
+.claude/
+
+# Not needed for the content-publishing automation
+Backups/
+Google Search Console/
+Horizon site - pages/
+pinterest/
+pinterest_batch*.csv
+publish_pinterest.py
+reddit-drafts.docx
+reddit_drafts.md
+robots.txt
+cleanup.py
+check_yoast.py
+
+# Brand assets, not needed by scripts
+*.png
+*.zip
+*.lnk
