@@ -58,9 +58,17 @@ def md_to_html(text):
 
 def upload_image(image_url, post_slug, alt_text=None):
     try:
-        r = requests.get(image_url, timeout=30)
-        r.raise_for_status()
-        content_type = r.headers.get('content-type', 'image/jpeg').split(';')[0]
+        if image_url.startswith('http'):
+            r = requests.get(image_url, timeout=30)
+            r.raise_for_status()
+            content = r.content
+            content_type = r.headers.get('content-type', 'image/jpeg').split(';')[0]
+        else:
+            # Local file path, relative to the repo root (e.g. images/stock/kitchen/123.jpg)
+            local_path = os.path.join(script_dir, image_url)
+            with open(local_path, 'rb') as f:
+                content = f.read()
+            content_type = 'image/png' if image_url.lower().endswith('.png') else 'image/jpeg'
         ext = 'jpg' if 'jpeg' in content_type else content_type.split('/')[-1]
         filename = f"{post_slug}.{ext}"
         media_headers = {
@@ -71,7 +79,7 @@ def upload_image(image_url, post_slug, alt_text=None):
         upload_r = requests.post(
             f"{WP_URL}/wp-json/wp/v2/media",
             headers=media_headers,
-            data=r.content,
+            data=content,
             timeout=60
         )
         if upload_r.status_code in [200, 201]:
