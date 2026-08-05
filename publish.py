@@ -46,9 +46,14 @@ def parse_frontmatter(content):
 def md_to_html(text):
     try:
         import markdown
-        return markdown.markdown(text, extensions=['tables', 'fenced_code'])
+        html = markdown.markdown(text, extensions=['tables', 'fenced_code'])
     except ImportError:
-        return text
+        html = text
+    return re.sub(
+        r'<a href="(https://www\.amazon\.com/[^"]+)">',
+        r'<a href="\1" rel="nofollow sponsored" target="_blank">',
+        html
+    )
 
 
 def upload_image(image_url, post_slug, alt_text=None):
