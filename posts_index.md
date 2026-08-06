@@ -80,6 +80,7 @@ Aggiorna questo file ogni volta che aggiungi nuovi post.
 | best-treadmills-2026 | general | ✅ pubblicato |
 | best-yoga-mats-2026 | general | ✅ pubblicato |
 | best-running-shoes-under-100 | price-range | ✅ pubblicato |
+| best-hiking-boots-for-back-pain | for-X | ✅ pubblicato |
 
 ---
 
