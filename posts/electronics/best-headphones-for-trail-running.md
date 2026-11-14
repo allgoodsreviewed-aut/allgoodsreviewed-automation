@@ -121,7 +121,7 @@ Bose applies its acoustic engineering to an open-ear design here, and the result
 
 ## 5. Beats Fit Pro — Best for Apple Users
 
-The Fit Pro's flexible wingtip is the most secure sealed-earbud fit we've tested for trail running — it locks into the ear's natural contours and resists coming loose even during technical descents. For iPhone users specifically, the H1 chip brings seamless switching, Find My integration, and one-tap setup that Android users don't get.
+The Fit Pro's flexible wingtip is the most secure sealed-earbud fit for trail running in our research, according to runners' reviews — it locks into the ear's natural contours and resists coming loose even during technical descents. For iPhone users specifically, the H1 chip brings seamless switching, Find My integration, and one-tap setup that Android users don't get.
 
 **Specs:** In-ear, sealed | IPX4 | 6-hour battery (24 with case) | Apple H1 chip | ANC + Transparency mode | Flexible wingtip fit
 

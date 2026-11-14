@@ -7,7 +7,7 @@ status: publish
 date: 2026-11-10T09:00:00
 excerpt: Tight counter space, no dishwasher, and thin walls change what makes a good coffee maker. Here are the best compact, quiet, and efficient picks for apartment living.
 ---
-Apartment kitchens come with real constraints that a suburban house doesn't: narrow counters, outlets shared with a microwave, cabinets too shallow for a tall carafe, and neighbors on the other side of a thin wall who don't want to hear a grinder at 6am. The best coffee maker for an apartment isn't necessarily the best coffee maker overall — it's the one that fits the footprint, doesn't hog an outlet, and makes enough coffee for one or two people without demanding a dedicated corner. We tested and researched machines specifically built for small-space living.
+Apartment kitchens come with real constraints that a suburban house doesn't: narrow counters, outlets shared with a microwave, cabinets too shallow for a tall carafe, and neighbors on the other side of a thin wall who don't want to hear a grinder at 6am. The best coffee maker for an apartment isn't necessarily the best coffee maker overall — it's the one that fits the footprint, doesn't hog an outlet, and makes enough coffee for one or two people without demanding a dedicated corner. We compared specs, expert reviews and thousands of owner reviews to find machines that genuinely suit small-space living.
 
 ## Our Top Picks at a Glance
 

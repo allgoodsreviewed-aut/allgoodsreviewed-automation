@@ -7,7 +7,7 @@ status: publish
 date: 2026-09-19T09:00:00
 excerpt: USB-rechargeable, cup-sized, and TSA-friendly — these portable blenders make a real smoothie in a hotel room, a car, or a gym bag without a countertop machine.
 ---
-The best portable blender for travel is the BlendJet 2 — a USB-C rechargeable blender that crushes ice and frozen fruit in a bottle you drink straight from, small enough to fit in a carry-on side pocket. For more raw power in a similar footprint, the Nutribullet Go trades a bit of battery life for a stronger motor that handles frozen ingredients more consistently. For the person who wants the absolute smallest option for a gym bag or backpack, the Beast Blender Go X's slim profile beats both on packability. We tested portable blenders across battery life, blade power on ice and frozen fruit, leak resistance, and how easy they are to clean with just water in a hotel bathroom.
+The best portable blender for travel is the BlendJet 2 — a USB-C rechargeable blender that crushes ice and frozen fruit in a bottle you drink straight from, small enough to fit in a carry-on side pocket. For more raw power in a similar footprint, the Nutribullet Go trades a bit of battery life for a stronger motor that handles frozen ingredients more consistently. For the person who wants the absolute smallest option for a gym bag or backpack, the Beast Blender Go X's slim profile beats both on packability. Drawing on specs and thousands of buyer reviews, we compared portable blenders on battery life, blade power on ice and frozen fruit, leak resistance, and how easy they are to clean with just water in a hotel bathroom.
 
 ## Our Top Picks at a Glance
 

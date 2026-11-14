@@ -7,7 +7,7 @@ status: publish
 date: 2026-08-28T09:00:00
 excerpt: Aging joints need more cushioning, more stability, and less break-in time. These are the hiking boots that give older hikers real support without sacrificing comfort on the trail.
 ---
-Hiking doesn't have to stop as you get older — but the boots you wore in your thirties probably aren't doing your knees and ankles any favors today. Aging changes how feet handle impact: cartilage cushioning thins, balance reactions slow down, and joints that once shrugged off a rocky descent now ache for days afterward. The right boot compensates for all of that with more underfoot cushioning, a wider and more stable base, easier on-and-off closures for hands that may have lost some dexterity, and support that reduces ankle-roll risk on uneven ground. We tested and researched boots built around those priorities, from lightweight day-hike options to sturdier boots for hikers managing arthritis or balance concerns.
+Hiking doesn't have to stop as you get older — but the boots you wore in your thirties probably aren't doing your knees and ankles any favors today. Aging changes how feet handle impact: cartilage cushioning thins, balance reactions slow down, and joints that once shrugged off a rocky descent now ache for days afterward. The right boot compensates for all of that with more underfoot cushioning, a wider and more stable base, easier on-and-off closures for hands that may have lost some dexterity, and support that reduces ankle-roll risk on uneven ground. We analyzed expert reviews and feedback from older hikers to find boots built around those priorities, from lightweight day-hike options to sturdier boots for hikers managing arthritis or balance concerns.
 
 ## Our Top Picks at a Glance
 

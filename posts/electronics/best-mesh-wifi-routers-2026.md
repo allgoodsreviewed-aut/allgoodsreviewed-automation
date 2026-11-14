@@ -56,7 +56,7 @@ Eero built its reputation on making mesh WiFi genuinely simple, and the 6+ conti
 **Specs:** WiFi 6 (AX3000) | 3-node kit | Up to 4,500 sq ft | Eero app | Alexa built-in on select nodes
 
 **What we love:**
-- The simplest setup process of any mesh system we tested
+- The simplest setup process of any mesh system we compared, according to buyer reviews
 - Automatic updates and threat protection included
 - Works seamlessly with Alexa and other Amazon smart home devices
 - Compact, unobtrusive node design that blends into any room
