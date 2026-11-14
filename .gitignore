@@ -21,3 +21,7 @@ check_yoast.py
 *.png
 *.zip
 *.lnk
+
+# Python cache / logs
+__pycache__/
+repair_log.txt

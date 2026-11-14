@@ -44,11 +44,16 @@ def parse_frontmatter(content):
 
 
 def md_to_html(text):
+    # Never fall back to publishing raw markdown: fail loudly instead.
     try:
         import markdown
-        html = markdown.markdown(text, extensions=['tables', 'fenced_code'])
     except ImportError:
-        html = text
+        sys.exit("ERROR: the 'markdown' package is missing. Run: python3 -m pip install markdown requests")
+    # Python-Markdown needs a blank line before a list, e.g. after "**What we love:**"
+    text = re.sub(r'^(?![ \t]*[-*+] )(?![ \t]*\d+\. )(.+)\n(?=[ \t]*[-*+] )', r'\1\n\n', text, flags=re.M)
+    html = markdown.markdown(text, extensions=['tables', 'fenced_code'])
+    if re.search(r'^\s*(#{2,} |\*\*|\|---)', html, re.M) or '<p>## ' in html:
+        sys.exit("ERROR: markdown conversion looks incomplete (raw markdown in output). Aborting publish.")
     return re.sub(
         r'<a href="(https://www\.amazon\.com/[^"]+)">',
         r'<a href="\1" rel="nofollow sponsored" target="_blank">',
