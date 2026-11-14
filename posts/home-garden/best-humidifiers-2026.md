@@ -156,7 +156,6 @@ Rinse the water tank daily and let it air dry. Deep clean with diluted white vin
 - [The Best Dehumidifiers of 2026: Our Top Picks](/best-dehumidifiers-2026/)
 - [The Best Air Purifiers of 2026: Our Top Picks](/best-air-purifiers-2026/)
 - [The Best Lawn Mowers of 2026: Our Top Picks](/best-lawn-mowers-2026/)
-- [Best Air Purifiers for Kids](/best-air-purifiers-for-kids/)
 
 ## How We Chose
 

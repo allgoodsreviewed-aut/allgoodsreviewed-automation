@@ -156,7 +156,6 @@ At least 6–12 inches from all walls for airflow. The center of the space is id
 - [The Best Humidifiers of 2026: Our Top Picks](/best-humidifiers-2026/)
 - [The Best Air Purifiers of 2026: Our Top Picks](/best-air-purifiers-2026/)
 - [The Best Lawn Mowers of 2026: Our Top Picks](/best-lawn-mowers-2026/)
-- [Best Air Purifiers for Kids](/best-air-purifiers-for-kids/)
 
 ## How We Chose
 

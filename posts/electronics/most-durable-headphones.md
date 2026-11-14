@@ -143,7 +143,6 @@ Some brands (Jabra, Sony) sell replacement ear tips, cushions, and even battery 
 ## Related Reviews
 
 - [The Best Wireless Headphones of 2026: Our Top Picks](/best-wireless-headphones-2026/)
-- [The Best Headphones for the Gym: Our Top Picks](/best-headphones-for-gym/)
 - [The Best Wireless Earbuds of 2026: Our Top Picks](/best-wireless-earbuds-2026/)
 - [The Most Durable Laptops: Our Top Picks](/most-durable-laptops/)
 
