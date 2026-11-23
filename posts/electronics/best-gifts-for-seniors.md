@@ -40,7 +40,7 @@ A digital photo frame sounds like a 2010 gift. The reason it keeps topping gift 
 
 The most common line in five-star reviews is some version of "she calls me every time a new photo of the kids shows up." The matte screen is easier on the eyes than a glossy tablet, and there's no subscription to pay. One recurring complaint: it needs Wi-Fi, so if your parents don't have a router, look at a frame that takes a USB stick or SD card instead.
 
-**[Buy the Aura Carver Mat on Amazon](https://www.amazon.com/dp/B09X2CL5HG?tag=allgoodsrev-20)**
+**[Buy the Aura Carver Mat on Amazon](https://www.amazon.com/s?k=Aura+Carver+Mat+digital+photo+frame&tag=allgoodsrev-20)**
 
 ### Sennheiser RS 120-W — For the Parent Who Plays the TV Too Loud
 
@@ -72,7 +72,7 @@ Fall detection is the reason most families look at a smartwatch for an aging par
 
 The condition is that it needs an iPhone to set up and work properly. If your parent uses Android or a flip phone, skip it. It also needs charging almost every night, which some older users simply forget. It works best for parents who are already comfortable with an iPhone. If you're shopping for a computer instead, our guide to the [best laptops for seniors](/best-laptops-for-seniors/) focuses on large screens and simple setups.
 
-**[Buy the Apple Watch SE on Amazon](https://www.amazon.com/dp/B0DGJ736JM?tag=allgoodsrev-20)**
+**[Buy the Apple Watch SE on Amazon](https://www.amazon.com/s?k=Apple+Watch+SE+GPS&tag=allgoodsrev-20)**
 
 ---
 
@@ -84,7 +84,7 @@ It's an expensive mug. It's also one of the most loved gifts in this guide, espe
 
 The app is optional: out of the box it holds a preset temperature, so your dad never has to download anything. It must be hand-washed, which is the most frequent complaint in reviews.
 
-**[Buy the Ember Mug 2 on Amazon](https://www.amazon.com/dp/B07NQRM6ML?tag=allgoodsrev-20)**
+**[Buy the Ember Mug 2 on Amazon](https://www.amazon.com/s?k=Ember+Mug+2+10+oz&tag=allgoodsrev-20)**
 
 ### Kitchen Mama Electric Can Opener — Small Gift, Daily Relief
 
@@ -92,7 +92,7 @@ For someone with arthritis or a weak grip, a manual can opener is a daily small 
 
 At around $30 it looks like a stocking stuffer, but reviews from caregivers describe it as one of the most-used things in the kitchen. If your parent cooks a lot, pair it with one of the [best air fryers for seniors](/best-air-fryers-for-seniors/), which are easier and safer to use than an oven.
 
-**[Buy the Kitchen Mama Electric Can Opener on Amazon](https://www.amazon.com/dp/B07FVQLBL3?tag=allgoodsrev-20)**
+**[Buy the Kitchen Mama Electric Can Opener on Amazon](https://www.amazon.com/s?k=Kitchen+Mama+Auto+Electric+Can+Opener&tag=allgoodsrev-20)**
 
 ### Sunbeam Heated Throw — Warmth With an Automatic Shut-Off
 
@@ -100,7 +100,7 @@ Older adults feel the cold more, and a heated throw is cheaper and safer than tu
 
 The controller cord is the usual complaint: it's short, so check where the outlet is relative to the favorite armchair.
 
-**[Buy the Sunbeam Heated Throw on Amazon](https://www.amazon.com/dp/B008BF2MAC?tag=allgoodsrev-20)**
+**[Buy the Sunbeam Heated Throw on Amazon](https://www.amazon.com/s?k=Sunbeam+heated+throw+blanket&tag=allgoodsrev-20)**
 
 ### American Lifetime Day Clock — For Early Memory Loss
 
@@ -108,7 +108,7 @@ This one is more specific, and for the right person it's genuinely helpful. The 
 
 Caregivers in reviews recommend placing it where it's seen first thing in the morning, like the bedside table or the kitchen.
 
-**[Buy the American Lifetime Day Clock on Amazon](https://www.amazon.com/dp/B07L42R8JR?tag=allgoodsrev-20)**
+**[Buy the American Lifetime Day Clock on Amazon](https://www.amazon.com/s?k=American+Lifetime+Day+Clock&tag=allgoodsrev-20)**
 
 ---
 
@@ -118,7 +118,7 @@ When the answer to "what do you need?" is always "nothing," the best gifts are t
 
 A **grandparent memory journal** ("Grandma, tell me your story" style) asks one question per page about childhood, first jobs and family history. It's cheap, and the finished journal often becomes a family keepsake. The giver's trick from reviews: fill in the first page together.
 
-**[Buy a grandparent memory journal on Amazon](https://www.amazon.com/dp/1645586197?tag=allgoodsrev-20)**
+**[Buy a grandparent memory journal on Amazon](https://www.amazon.com/s?k=Grandma+Tell+Me+Your+Story+memory+journal&tag=allgoodsrev-20)**
 
 Other ideas that don't need a shopping cart: a printed photo book of the year, a standing monthly lunch date, or a few hours of your time to finally sort out their phone, their photos or that box of old slides.
 
