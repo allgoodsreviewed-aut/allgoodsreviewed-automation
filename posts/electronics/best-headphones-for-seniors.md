@@ -11,8 +11,6 @@ excerpt: The best headphones for older adults prioritize clear speech, easy cont
 
 The best headphones for seniors depend on one factor more than any other: whether you're watching TV or using a phone and computer. For TV, the Sennheiser RS 120-W is the answer — it uses RF wireless (not Bluetooth), which means no pairing process, no Bluetooth dropout, and range through walls up to 100 meters. You put it on, it works. For everything else — phone calls, music, audiobooks — the Bose QuietComfort 45 is the most consistently recommended choice for older adults: active noise cancellation helps with speech clarity in noisy environments, the controls are large physical buttons (not touch surfaces), and the ear cushions are soft enough for all-day wear without causing pressure discomfort. For hearing aid users specifically, over-ear circumaural designs matter — on-ear headphones press against hearing aid domes, causing discomfort and feedback; over-ear cups create a cavity that accommodates the hearing aid without contact.
 
-**Black Friday & Cyber Monday 2026 (Nov 27–30):** headphones like the ones in this guide are often discounted during the holiday sales. Prices in the table are typical prices, so check the current price on Amazon before you buy.
-
 ## Our Top Picks at a Glance
 
 | Product | Best For | Connection | Price |
